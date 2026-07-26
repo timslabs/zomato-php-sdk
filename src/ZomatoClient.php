@@ -16,7 +16,7 @@ use Tims\Zomato\Http\HttpClient;
  * Auth: pass your API key as the `user-key` header (developer portal).
  * Base URL: https://developers.zomato.com/api/v2.1
  *
- * @see https://www.zomato.com/developer/integration/docs/api-documentation
+ * @see https://developers.zomato.com/api
  */
 class ZomatoClient
 {
